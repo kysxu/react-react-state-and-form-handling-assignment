@@ -83,6 +83,18 @@ body {
   width: 50px;
   height: 50px;
   cursor: pointer;
+  background-color: var(--secondary-color);
+  color: white;
+  border: 3px solid var(--highlight-color);
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.delete-button:hover {
+  background-color: #d32f2f;
+  transform: scale(1.1);
 }
 
 /* form styles */
@@ -156,4 +168,11 @@ button {
   font-size: 30px;
   outline: none;
   border: 5px solid var(--secondary-color);
+}
+
+.error-text {
+  color: #d32f2f;
+  font-size: 20px;
+  margin-top: 5px;
+  margin-left: 20px;
 }
